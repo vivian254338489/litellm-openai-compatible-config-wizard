@@ -1,0 +1,10 @@
+model_list:
+  - model_name: tken-chat
+    litellm_params:
+      model: openai/replace-with-model
+      api_base: https://www.tken.shop/v1
+      api_key: os.environ/OPENAI_COMPAT_API_KEY
+
+router_settings:
+  fallbacks:
+    - tken-chat: [backup-chat]

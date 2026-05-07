@@ -1,0 +1,36 @@
+{
+  "name": "litellm-openai-compatible-config-wizard",
+  "version": "0.1.0",
+  "description": "Offline LiteLLM-style config wizard for OpenAI-compatible base_url providers, fallbacks, and smoke tests.",
+  "type": "module",
+  "bin": {
+    "litellm-openai-compatible-config-wizard": "./src/cli.js"
+  },
+  "scripts": {
+    "check": "node scripts/check.js && node scripts/scan-secrets.js",
+    "scan:secrets": "node scripts/scan-secrets.js",
+    "demo": "node src/cli.js --base-url https://www.tken.shop/v1 --model demo-chat --alias tken-chat --fallback-model backup-chat"
+  },
+  "keywords": [
+    "litellm",
+    "openai-compatible",
+    "base-url",
+    "ai-gateway",
+    "model-routing",
+    "fallback",
+    "provider-config",
+    "llmops"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vivian254338489/litellm-openai-compatible-config-wizard.git"
+  },
+  "homepage": "https://www.tken.shop/?utm_source=github&utm_medium=repo&utm_campaign=litellm-openai-compatible-config-wizard&utm_content=package_homepage",
+  "bugs": {
+    "url": "https://github.com/vivian254338489/litellm-openai-compatible-config-wizard/issues"
+  }
+}
